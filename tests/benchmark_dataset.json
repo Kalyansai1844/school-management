@@ -1,0 +1,2397 @@
+[
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 1?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 1 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    50100.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50100.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 2?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 2 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    50200.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50200.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 3?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 3 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    50300.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50300.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 4?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 4 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    50400.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50400.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 5?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 5 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    50500.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50500.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 6?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 6 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    50600.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50600.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 7?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 7 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    50700.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50700.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 8?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 8 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    50800.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50800.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 9?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 9 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    50900.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50900.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 10?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 10 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    51000.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "51000.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 11?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 11 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    51100.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "51100.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 12?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 12 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    51200.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "51200.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 13?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 13 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    51300.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "51300.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 14?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 14 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    51400.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "51400.0"
+        ]
+    },
+    {
+        "domain": "fees_and_payments",
+        "question": "What is the total amount of outstanding fees for school 15?",
+        "expected_sql": "SELECT SUM(sf.balance_amount) FROM student_fees sf JOIN fee_structures fs ON sf.fee_structure_id = fs.fee_structure_id WHERE fs.school_id = 15 AND sf.status IN ('Pending', 'Partial') LIMIT 100",
+        "expected_tables": [
+            "student_fees",
+            "fee_structures"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_outstanding"
+            ],
+            "rows": [
+                [
+                    51500.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "51500.0"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "How much fee was collected by branch 1 this month?",
+        "expected_sql": "SELECT SUM(fr.total_amount) FROM fee_receipts fr JOIN master_schools ms ON fr.school_id = ms.id WHERE ms.id = 1 LIMIT 100",
+        "expected_tables": [
+            "fee_receipts",
+            "master_schools"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_collected"
+            ],
+            "rows": [
+                [
+                    100100.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "100100.0"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "How much fee was collected by branch 2 this month?",
+        "expected_sql": "SELECT SUM(fr.total_amount) FROM fee_receipts fr JOIN master_schools ms ON fr.school_id = ms.id WHERE ms.id = 2 LIMIT 100",
+        "expected_tables": [
+            "fee_receipts",
+            "master_schools"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_collected"
+            ],
+            "rows": [
+                [
+                    100200.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "100200.0"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "How much fee was collected by branch 3 this month?",
+        "expected_sql": "SELECT SUM(fr.total_amount) FROM fee_receipts fr JOIN master_schools ms ON fr.school_id = ms.id WHERE ms.id = 3 LIMIT 100",
+        "expected_tables": [
+            "fee_receipts",
+            "master_schools"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_collected"
+            ],
+            "rows": [
+                [
+                    100300.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "100300.0"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "How much fee was collected by branch 4 this month?",
+        "expected_sql": "SELECT SUM(fr.total_amount) FROM fee_receipts fr JOIN master_schools ms ON fr.school_id = ms.id WHERE ms.id = 4 LIMIT 100",
+        "expected_tables": [
+            "fee_receipts",
+            "master_schools"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_collected"
+            ],
+            "rows": [
+                [
+                    100400.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "100400.0"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "How much fee was collected by branch 5 this month?",
+        "expected_sql": "SELECT SUM(fr.total_amount) FROM fee_receipts fr JOIN master_schools ms ON fr.school_id = ms.id WHERE ms.id = 5 LIMIT 100",
+        "expected_tables": [
+            "fee_receipts",
+            "master_schools"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_collected"
+            ],
+            "rows": [
+                [
+                    100500.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "100500.0"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "How much fee was collected by branch 6 this month?",
+        "expected_sql": "SELECT SUM(fr.total_amount) FROM fee_receipts fr JOIN master_schools ms ON fr.school_id = ms.id WHERE ms.id = 6 LIMIT 100",
+        "expected_tables": [
+            "fee_receipts",
+            "master_schools"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_collected"
+            ],
+            "rows": [
+                [
+                    100600.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "100600.0"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "How much fee was collected by branch 7 this month?",
+        "expected_sql": "SELECT SUM(fr.total_amount) FROM fee_receipts fr JOIN master_schools ms ON fr.school_id = ms.id WHERE ms.id = 7 LIMIT 100",
+        "expected_tables": [
+            "fee_receipts",
+            "master_schools"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_collected"
+            ],
+            "rows": [
+                [
+                    100700.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "100700.0"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "How much fee was collected by branch 8 this month?",
+        "expected_sql": "SELECT SUM(fr.total_amount) FROM fee_receipts fr JOIN master_schools ms ON fr.school_id = ms.id WHERE ms.id = 8 LIMIT 100",
+        "expected_tables": [
+            "fee_receipts",
+            "master_schools"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_collected"
+            ],
+            "rows": [
+                [
+                    100800.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "100800.0"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "How much fee was collected by branch 9 this month?",
+        "expected_sql": "SELECT SUM(fr.total_amount) FROM fee_receipts fr JOIN master_schools ms ON fr.school_id = ms.id WHERE ms.id = 9 LIMIT 100",
+        "expected_tables": [
+            "fee_receipts",
+            "master_schools"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_collected"
+            ],
+            "rows": [
+                [
+                    100900.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "100900.0"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "How much fee was collected by branch 10 this month?",
+        "expected_sql": "SELECT SUM(fr.total_amount) FROM fee_receipts fr JOIN master_schools ms ON fr.school_id = ms.id WHERE ms.id = 10 LIMIT 100",
+        "expected_tables": [
+            "fee_receipts",
+            "master_schools"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "total_collected"
+            ],
+            "rows": [
+                [
+                    101000.0
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "101000.0"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Submitted admissions for school 1",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 1 AND a.status = 'Submitted' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM001",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Submitted admissions for school 2",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 2 AND a.status = 'Submitted' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM002",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Submitted admissions for school 3",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 3 AND a.status = 'Submitted' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM003",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Documents Verified admissions for school 1",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 1 AND a.status = 'Documents Verified' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM001",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Documents Verified admissions for school 2",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 2 AND a.status = 'Documents Verified' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM002",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Documents Verified admissions for school 3",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 3 AND a.status = 'Documents Verified' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM003",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Payment Pending admissions for school 1",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 1 AND a.status = 'Payment Pending' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM001",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Payment Pending admissions for school 2",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 2 AND a.status = 'Payment Pending' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM002",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Payment Pending admissions for school 3",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 3 AND a.status = 'Payment Pending' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM003",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Approved admissions for school 1",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 1 AND a.status = 'Approved' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM001",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Approved admissions for school 2",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 2 AND a.status = 'Approved' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM002",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Approved admissions for school 3",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 3 AND a.status = 'Approved' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM003",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Rejected admissions for school 1",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 1 AND a.status = 'Rejected' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM001",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Rejected admissions for school 2",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 2 AND a.status = 'Rejected' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM002",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "admissions",
+        "question": "Show all Rejected admissions for school 3",
+        "expected_sql": "SELECT a.admission_number, a.student_name FROM admissions a WHERE a.school_id = 3 AND a.status = 'Rejected' LIMIT 100",
+        "expected_tables": [
+            "admissions"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "admission_number",
+                "student_name"
+            ],
+            "rows": [
+                [
+                    "ADM003",
+                    "John Doe"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "John Doe"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 1",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 1 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 2",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 2 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 3",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 3 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 4",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 4 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 5",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 5 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 6",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 6 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 7",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 7 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 8",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 8 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 9",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 9 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 10",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 10 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 11",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 11 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 12",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 12 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 13",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 13 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 14",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 14 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "student_info",
+        "question": "List all active students in class 15",
+        "expected_sql": "SELECT s.first_name, s.last_name FROM students s JOIN student_enrollments se ON s.student_id = se.student_id WHERE se.class_id = 15 AND se.status = 'Active' LIMIT 100",
+        "expected_tables": [
+            "students",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "first_name",
+                "last_name"
+            ],
+            "rows": [
+                [
+                    "Alice",
+                    "Smith"
+                ],
+                [
+                    "Bob",
+                    "Jones"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Alice",
+            "Bob"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 1?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 1 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 2?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 2 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 3?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 3 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 4?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 4 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 5?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 5 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 6?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 6 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 7?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 7 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 8?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 8 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 9?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 9 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 10?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 10 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 11?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 11 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 12?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 12 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 13?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 13 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 14?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 14 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "classes_sections",
+        "question": "What sections are available in Class 15?",
+        "expected_sql": "SELECT sec.section_name FROM sections sec WHERE sec.class_id = 15 AND sec.status = 1 LIMIT 100",
+        "expected_tables": [
+            "sections"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "section_name"
+            ],
+            "rows": [
+                [
+                    "Section A"
+                ],
+                [
+                    "Section B"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Section A",
+            "Section B"
+        ]
+    },
+    {
+        "domain": "vacancies",
+        "question": "How many vacancies are left in class 1?",
+        "expected_sql": "SELECT c.seats - COUNT(se.enrollment_id) AS vacancies FROM classes c LEFT JOIN student_enrollments se ON c.class_id = se.class_id AND se.status = 'Active' WHERE c.class_id = 1 GROUP BY c.class_id, c.seats LIMIT 100",
+        "expected_tables": [
+            "classes",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "vacancies"
+            ],
+            "rows": [
+                [
+                    11
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "11"
+        ]
+    },
+    {
+        "domain": "vacancies",
+        "question": "How many vacancies are left in class 2?",
+        "expected_sql": "SELECT c.seats - COUNT(se.enrollment_id) AS vacancies FROM classes c LEFT JOIN student_enrollments se ON c.class_id = se.class_id AND se.status = 'Active' WHERE c.class_id = 2 GROUP BY c.class_id, c.seats LIMIT 100",
+        "expected_tables": [
+            "classes",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "vacancies"
+            ],
+            "rows": [
+                [
+                    12
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "12"
+        ]
+    },
+    {
+        "domain": "vacancies",
+        "question": "How many vacancies are left in class 3?",
+        "expected_sql": "SELECT c.seats - COUNT(se.enrollment_id) AS vacancies FROM classes c LEFT JOIN student_enrollments se ON c.class_id = se.class_id AND se.status = 'Active' WHERE c.class_id = 3 GROUP BY c.class_id, c.seats LIMIT 100",
+        "expected_tables": [
+            "classes",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "vacancies"
+            ],
+            "rows": [
+                [
+                    13
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "13"
+        ]
+    },
+    {
+        "domain": "vacancies",
+        "question": "How many vacancies are left in class 4?",
+        "expected_sql": "SELECT c.seats - COUNT(se.enrollment_id) AS vacancies FROM classes c LEFT JOIN student_enrollments se ON c.class_id = se.class_id AND se.status = 'Active' WHERE c.class_id = 4 GROUP BY c.class_id, c.seats LIMIT 100",
+        "expected_tables": [
+            "classes",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "vacancies"
+            ],
+            "rows": [
+                [
+                    14
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "14"
+        ]
+    },
+    {
+        "domain": "vacancies",
+        "question": "How many vacancies are left in class 5?",
+        "expected_sql": "SELECT c.seats - COUNT(se.enrollment_id) AS vacancies FROM classes c LEFT JOIN student_enrollments se ON c.class_id = se.class_id AND se.status = 'Active' WHERE c.class_id = 5 GROUP BY c.class_id, c.seats LIMIT 100",
+        "expected_tables": [
+            "classes",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "vacancies"
+            ],
+            "rows": [
+                [
+                    15
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "15"
+        ]
+    },
+    {
+        "domain": "vacancies",
+        "question": "How many vacancies are left in class 6?",
+        "expected_sql": "SELECT c.seats - COUNT(se.enrollment_id) AS vacancies FROM classes c LEFT JOIN student_enrollments se ON c.class_id = se.class_id AND se.status = 'Active' WHERE c.class_id = 6 GROUP BY c.class_id, c.seats LIMIT 100",
+        "expected_tables": [
+            "classes",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "vacancies"
+            ],
+            "rows": [
+                [
+                    16
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "16"
+        ]
+    },
+    {
+        "domain": "vacancies",
+        "question": "How many vacancies are left in class 7?",
+        "expected_sql": "SELECT c.seats - COUNT(se.enrollment_id) AS vacancies FROM classes c LEFT JOIN student_enrollments se ON c.class_id = se.class_id AND se.status = 'Active' WHERE c.class_id = 7 GROUP BY c.class_id, c.seats LIMIT 100",
+        "expected_tables": [
+            "classes",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "vacancies"
+            ],
+            "rows": [
+                [
+                    17
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "17"
+        ]
+    },
+    {
+        "domain": "vacancies",
+        "question": "How many vacancies are left in class 8?",
+        "expected_sql": "SELECT c.seats - COUNT(se.enrollment_id) AS vacancies FROM classes c LEFT JOIN student_enrollments se ON c.class_id = se.class_id AND se.status = 'Active' WHERE c.class_id = 8 GROUP BY c.class_id, c.seats LIMIT 100",
+        "expected_tables": [
+            "classes",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "vacancies"
+            ],
+            "rows": [
+                [
+                    18
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "18"
+        ]
+    },
+    {
+        "domain": "vacancies",
+        "question": "How many vacancies are left in class 9?",
+        "expected_sql": "SELECT c.seats - COUNT(se.enrollment_id) AS vacancies FROM classes c LEFT JOIN student_enrollments se ON c.class_id = se.class_id AND se.status = 'Active' WHERE c.class_id = 9 GROUP BY c.class_id, c.seats LIMIT 100",
+        "expected_tables": [
+            "classes",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "vacancies"
+            ],
+            "rows": [
+                [
+                    19
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "19"
+        ]
+    },
+    {
+        "domain": "vacancies",
+        "question": "How many vacancies are left in class 10?",
+        "expected_sql": "SELECT c.seats - COUNT(se.enrollment_id) AS vacancies FROM classes c LEFT JOIN student_enrollments se ON c.class_id = se.class_id AND se.status = 'Active' WHERE c.class_id = 10 GROUP BY c.class_id, c.seats LIMIT 100",
+        "expected_tables": [
+            "classes",
+            "student_enrollments"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "vacancies"
+            ],
+            "rows": [
+                [
+                    20
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "20"
+        ]
+    },
+    {
+        "domain": "school_branch",
+        "question": "List all branches for school 1",
+        "expected_sql": "SELECT b.branch_name, b.city FROM branches b WHERE b.school_id = 1 AND b.status = 1 LIMIT 100",
+        "expected_tables": [
+            "branches"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "branch_name",
+                "city"
+            ],
+            "rows": [
+                [
+                    "Branch 1",
+                    "New York"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Branch 1",
+            "New York"
+        ]
+    },
+    {
+        "domain": "school_branch",
+        "question": "List all branches for school 2",
+        "expected_sql": "SELECT b.branch_name, b.city FROM branches b WHERE b.school_id = 2 AND b.status = 1 LIMIT 100",
+        "expected_tables": [
+            "branches"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "branch_name",
+                "city"
+            ],
+            "rows": [
+                [
+                    "Branch 2",
+                    "New York"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Branch 2",
+            "New York"
+        ]
+    },
+    {
+        "domain": "school_branch",
+        "question": "List all branches for school 3",
+        "expected_sql": "SELECT b.branch_name, b.city FROM branches b WHERE b.school_id = 3 AND b.status = 1 LIMIT 100",
+        "expected_tables": [
+            "branches"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "branch_name",
+                "city"
+            ],
+            "rows": [
+                [
+                    "Branch 3",
+                    "New York"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Branch 3",
+            "New York"
+        ]
+    },
+    {
+        "domain": "school_branch",
+        "question": "List all branches for school 4",
+        "expected_sql": "SELECT b.branch_name, b.city FROM branches b WHERE b.school_id = 4 AND b.status = 1 LIMIT 100",
+        "expected_tables": [
+            "branches"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "branch_name",
+                "city"
+            ],
+            "rows": [
+                [
+                    "Branch 4",
+                    "New York"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Branch 4",
+            "New York"
+        ]
+    },
+    {
+        "domain": "school_branch",
+        "question": "List all branches for school 5",
+        "expected_sql": "SELECT b.branch_name, b.city FROM branches b WHERE b.school_id = 5 AND b.status = 1 LIMIT 100",
+        "expected_tables": [
+            "branches"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "branch_name",
+                "city"
+            ],
+            "rows": [
+                [
+                    "Branch 5",
+                    "New York"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Branch 5",
+            "New York"
+        ]
+    },
+    {
+        "domain": "school_branch",
+        "question": "List all branches for school 6",
+        "expected_sql": "SELECT b.branch_name, b.city FROM branches b WHERE b.school_id = 6 AND b.status = 1 LIMIT 100",
+        "expected_tables": [
+            "branches"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "branch_name",
+                "city"
+            ],
+            "rows": [
+                [
+                    "Branch 6",
+                    "New York"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Branch 6",
+            "New York"
+        ]
+    },
+    {
+        "domain": "school_branch",
+        "question": "List all branches for school 7",
+        "expected_sql": "SELECT b.branch_name, b.city FROM branches b WHERE b.school_id = 7 AND b.status = 1 LIMIT 100",
+        "expected_tables": [
+            "branches"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "branch_name",
+                "city"
+            ],
+            "rows": [
+                [
+                    "Branch 7",
+                    "New York"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Branch 7",
+            "New York"
+        ]
+    },
+    {
+        "domain": "school_branch",
+        "question": "List all branches for school 8",
+        "expected_sql": "SELECT b.branch_name, b.city FROM branches b WHERE b.school_id = 8 AND b.status = 1 LIMIT 100",
+        "expected_tables": [
+            "branches"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "branch_name",
+                "city"
+            ],
+            "rows": [
+                [
+                    "Branch 8",
+                    "New York"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Branch 8",
+            "New York"
+        ]
+    },
+    {
+        "domain": "school_branch",
+        "question": "List all branches for school 9",
+        "expected_sql": "SELECT b.branch_name, b.city FROM branches b WHERE b.school_id = 9 AND b.status = 1 LIMIT 100",
+        "expected_tables": [
+            "branches"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "branch_name",
+                "city"
+            ],
+            "rows": [
+                [
+                    "Branch 9",
+                    "New York"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Branch 9",
+            "New York"
+        ]
+    },
+    {
+        "domain": "school_branch",
+        "question": "List all branches for school 10",
+        "expected_sql": "SELECT b.branch_name, b.city FROM branches b WHERE b.school_id = 10 AND b.status = 1 LIMIT 100",
+        "expected_tables": [
+            "branches"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "branch_name",
+                "city"
+            ],
+            "rows": [
+                [
+                    "Branch 10",
+                    "New York"
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "Branch 10",
+            "New York"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "Show the monthly collection report for year 2021",
+        "expected_sql": "SELECT DATE_FORMAT(payment_date, '%Y-%m') AS month, SUM(total_amount) FROM fee_receipts WHERE YEAR(payment_date) = 2021 GROUP BY month ORDER BY month LIMIT 100",
+        "expected_tables": [
+            "fee_receipts"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "month",
+                "total"
+            ],
+            "rows": [
+                [
+                    "2021-01",
+                    50000
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50000"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "Show the monthly collection report for year 2022",
+        "expected_sql": "SELECT DATE_FORMAT(payment_date, '%Y-%m') AS month, SUM(total_amount) FROM fee_receipts WHERE YEAR(payment_date) = 2022 GROUP BY month ORDER BY month LIMIT 100",
+        "expected_tables": [
+            "fee_receipts"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "month",
+                "total"
+            ],
+            "rows": [
+                [
+                    "2022-01",
+                    50000
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50000"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "Show the monthly collection report for year 2023",
+        "expected_sql": "SELECT DATE_FORMAT(payment_date, '%Y-%m') AS month, SUM(total_amount) FROM fee_receipts WHERE YEAR(payment_date) = 2023 GROUP BY month ORDER BY month LIMIT 100",
+        "expected_tables": [
+            "fee_receipts"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "month",
+                "total"
+            ],
+            "rows": [
+                [
+                    "2023-01",
+                    50000
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50000"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "Show the monthly collection report for year 2024",
+        "expected_sql": "SELECT DATE_FORMAT(payment_date, '%Y-%m') AS month, SUM(total_amount) FROM fee_receipts WHERE YEAR(payment_date) = 2024 GROUP BY month ORDER BY month LIMIT 100",
+        "expected_tables": [
+            "fee_receipts"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "month",
+                "total"
+            ],
+            "rows": [
+                [
+                    "2024-01",
+                    50000
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50000"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "Show the monthly collection report for year 2025",
+        "expected_sql": "SELECT DATE_FORMAT(payment_date, '%Y-%m') AS month, SUM(total_amount) FROM fee_receipts WHERE YEAR(payment_date) = 2025 GROUP BY month ORDER BY month LIMIT 100",
+        "expected_tables": [
+            "fee_receipts"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "month",
+                "total"
+            ],
+            "rows": [
+                [
+                    "2025-01",
+                    50000
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50000"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "Show the monthly collection report for year 2026",
+        "expected_sql": "SELECT DATE_FORMAT(payment_date, '%Y-%m') AS month, SUM(total_amount) FROM fee_receipts WHERE YEAR(payment_date) = 2026 GROUP BY month ORDER BY month LIMIT 100",
+        "expected_tables": [
+            "fee_receipts"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "month",
+                "total"
+            ],
+            "rows": [
+                [
+                    "2026-01",
+                    50000
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50000"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "Show the monthly collection report for year 2027",
+        "expected_sql": "SELECT DATE_FORMAT(payment_date, '%Y-%m') AS month, SUM(total_amount) FROM fee_receipts WHERE YEAR(payment_date) = 2027 GROUP BY month ORDER BY month LIMIT 100",
+        "expected_tables": [
+            "fee_receipts"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "month",
+                "total"
+            ],
+            "rows": [
+                [
+                    "2027-01",
+                    50000
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50000"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "Show the monthly collection report for year 2028",
+        "expected_sql": "SELECT DATE_FORMAT(payment_date, '%Y-%m') AS month, SUM(total_amount) FROM fee_receipts WHERE YEAR(payment_date) = 2028 GROUP BY month ORDER BY month LIMIT 100",
+        "expected_tables": [
+            "fee_receipts"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "month",
+                "total"
+            ],
+            "rows": [
+                [
+                    "2028-01",
+                    50000
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50000"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "Show the monthly collection report for year 2029",
+        "expected_sql": "SELECT DATE_FORMAT(payment_date, '%Y-%m') AS month, SUM(total_amount) FROM fee_receipts WHERE YEAR(payment_date) = 2029 GROUP BY month ORDER BY month LIMIT 100",
+        "expected_tables": [
+            "fee_receipts"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "month",
+                "total"
+            ],
+            "rows": [
+                [
+                    "2029-01",
+                    50000
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50000"
+        ]
+    },
+    {
+        "domain": "collection_report",
+        "question": "Show the monthly collection report for year 2020",
+        "expected_sql": "SELECT DATE_FORMAT(payment_date, '%Y-%m') AS month, SUM(total_amount) FROM fee_receipts WHERE YEAR(payment_date) = 2020 GROUP BY month ORDER BY month LIMIT 100",
+        "expected_tables": [
+            "fee_receipts"
+        ],
+        "mock_db_result": {
+            "columns": [
+                "month",
+                "total"
+            ],
+            "rows": [
+                [
+                    "2020-01",
+                    50000
+                ]
+            ]
+        },
+        "expected_summary_contains": [
+            "50000"
+        ]
+    }
+]
