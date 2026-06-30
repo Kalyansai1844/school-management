@@ -1,0 +1,56 @@
+# .dockerignore — exclude files that must never enter Docker build context
+# This reduces image size, prevents secret leakage, and speeds up builds.
+
+# ── Secrets & credentials ──────────────────────────────────────────────────────
+.env
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# ── Python artifacts ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Testing & coverage ─────────────────────────────────────────────────────────
+tests/
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+pytest.ini
+pyproject.toml
+
+# ── IDE & OS artifacts ─────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── Git ────────────────────────────────────────────────────────────────────────
+.git/
+.gitignore
+.github/
+
+# ── Documentation (not needed at runtime) ─────────────────────────────────────
+*.md
+docs/
+
+# ── Database seeds (never in containers) ──────────────────────────────────────
+*.sql

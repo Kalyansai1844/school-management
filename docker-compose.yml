@@ -1,0 +1,109 @@
+version: '3.8'
+
+# ─────────────────────────────────────────────────────────────────────────────
+# AI School Fee Management Assistant — Docker Compose
+#
+# Usage:
+#   Development:  docker compose up
+#   Production:   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+#
+# IMPORTANT: Never commit real secrets here.
+# Copy .env.example to .env and fill in values before starting.
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+
+  # ── FastAPI Backend ──────────────────────────────────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: school_assistant_backend
+    image: school-assistant-backend:latest
+    ports:
+      - "8000:8000"
+
+    # Load secrets from .env — never hardcode credentials in this file
+    env_file:
+      - .env
+
+    environment:
+      # Override DB host for Docker networking (backend cannot reach localhost)
+      - MYSQL_HOST=${MYSQL_HOST:-host.docker.internal}
+      - ENVIRONMENT=${ENVIRONMENT:-development}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+
+    # Restart policy: always restart unless manually stopped
+    restart: unless-stopped
+
+    # Health check: verify the /health endpoint responds before frontend starts
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 20s
+
+    # Resource limits — prevent runaway container from starving the host
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 1G
+        reservations:
+          cpus: '0.25'
+          memory: 256M
+
+    # Structured logging — timestamps, JSON-compatible output
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "5"
+
+  # ── Streamlit Frontend ───────────────────────────────────────────────────────
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: school_assistant_frontend
+    image: school-assistant-frontend:latest
+    ports:
+      - "8501:8501"
+
+    environment:
+      # Point to the backend service by its Docker Compose service name
+      - BACKEND_URL=http://backend:8000
+      # Load API key from environment (set in .env, NOT hardcoded here)
+      - FASTAPI_API_KEY=${FASTAPI_API_KEY}
+
+    # Only start after backend is healthy
+    depends_on:
+      backend:
+        condition: service_healthy
+
+    restart: unless-stopped
+
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 25s
+
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 512M
+        reservations:
+          cpus: '0.1'
+          memory: 128M
+
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "25m"
+        max-file: "3"
